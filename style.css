@@ -455,15 +455,44 @@ footer {
     border-top: 1px solid var(--border-subtle);
     background: rgba(255, 255, 255, 0.6);
 }
-
-@media (max-width: 900px) {
-    .bento-grid {
-        grid-template-columns: 1fr;
+/* تحسين العرض على التابلت (بطاقتين في الصف) */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
+}
+
+/* تحسين العرض على الجوال (بطاقة واحدة في كل صف + تنسيق الهيدر) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        border-radius: 24px;
+        padding: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .bento-grid,
+    .projects-grid {
+        grid-template-columns: 1fr; 
+    }
+
     .main-intro {
         grid-row: auto;
+        padding: 1.8rem;
     }
+
     .main-intro h1 {
-        font-size: 2.3rem;
+        font-size: 2.1rem;
+    }
+
+    .phone-frame {
+        width: 240px;
+        height: 480px;
     }
 }
