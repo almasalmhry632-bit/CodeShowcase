@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeShowcase | Flutter & UI Developer</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- خلفية الشبكة العصرية والإضاءات المتداخلة -->
+    <div class="bg-pattern"></div>
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+
+    <!-- شريط التنقل العائم -->
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-dot"></span> CodeShowcase
+            </div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#work">Projects</a>
+                <a href="#work" class="nav-cta">View Portfolio</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- قسم التعريف بنظام Bento Grid العصري -->
+    <section class="hero-bento" id="about">
+        <div class="bento-grid">
+            
+            <!-- البطاقة الرئيسية الكبيرة -->
+            <div class="bento-card main-intro">
+                <div class="status-pill">
+                    <span class="pulse-dot"></span> Available for Creative Projects
+                </div>
+                <h1>Crafting Modern <span>Flutter Apps</span> & Aesthetic Visuals.</h1>
+                <p>
+                    Welcome to <strong>CodeShowcase</strong>. I'm a 23-year-old developer passionate about designing captivating modern backgrounds and building smooth, high-performance mobile applications with Flutter.
+                </p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn-primary">Explore My Work ↓</a>
+                </div>
+            </div>
+
+            <!-- بطاقة المؤهل الأكاديمي -->
+            <div class="bento-card edu-card">
+                <div class="card-icon">🎓</div>
+                <h3>Academic Excellence</h3>
+                <p class="highlight-text">Programming & Computer Science</p>
+                <span class="honor-badge">Class Honors • Excellent</span>
+            </div>
+
+            <!-- بطاقة المهارات والتقنيات -->
+            <div class="bento-card skills-card">
+                <h3>Core Stack & Focus</h3>
+                <div class="skills-tags">
+                    <span>Flutter</span>
+                    <span>Dart</span>
+                    <span>UI/UX Backgrounds</span>
+                    <span>HTML5 & CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Responsive Design</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم تصفح الأعمال -->
+    <section class="projects-section" id="work">
+        <div class="section-header">
+            <span class="sub-title">PORTFOLIO</span>
+            <h2>Featured Projects</h2>
+            <p>A curated showcase of my Flutter applications and modern UI background designs</p>
+        </div>
+
+        <!-- أزرار التصفية العصرية -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterProjects('all', this)">All Work</button>
+            <button class="filter-btn" onclick="filterProjects('flutter', this)">Flutter Apps</button>
+            <button class="filter-btn" onclick="filterProjects('ui', this)">Modern Backgrounds</button>
+        </div>
+
+        <!-- شبكة المشاريع (3 بطاقات في كل صف) -->
+        <div class="projects-grid" id="projectsGrid">
+            
+            <!-- البطاقة 1 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/cinemaroon.png" alt="CineMaroon App" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Animation</span>
+                    </div>
+                    <h3>CineMaroon Splash</h3>
+                    <p>A sleek cinema experience featuring custom splash transitions, rich dark aesthetics, and fluid navigation.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 2 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/purple_ink.jpeg" alt="Purple Ink App" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • UI/UX</span>
+                    </div>
+                    <h3>Purple-Ink Home</h3>
+                    <p>An elegant novel and library application designed with intuitive user flows, custom cards, and smooth state handling.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 3 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/log_in_cinemaroon.png" alt="CineMaroon Login" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Auth UI</span>
+                    </div>
+                    <h3>CineMaroon Login</h3>
+                    <p>Modern authentication screen with custom gradient buttons, clean input fields, and seamless user onboarding.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 4 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/library_purple_ink.jpeg" alt="Purple Ink Library" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • State Management</span>
+                    </div>
+                    <h3>My Library Screen</h3>
+                    <p>Organized personal reading shelf allowing users to track reading progress, favorites, and completed books.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 5 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/list_purple_ink.jpeg" alt="Purple Ink List" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Custom Lists</span>
+                    </div>
+                    <h3>Novel Chapters & Lists</h3>
+                    <p>Clean, readable list layouts built with custom Flutter widgets for effortless browsing across categories.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 6 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/profile_purple_ink.jpeg" alt="Purple Ink Profile" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • User Profile</span>
+                    </div>
+                    <h3>User Profile & Settings</h3>
+                    <p>Personalized user profile interface featuring avatar customization, account details, and dark theme harmony.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 7 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/sign_up_cinemaroon.png" alt="CineMaroon Sign Up" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Forms</span>
+                    </div>
+                    <h3>CineMaroon Registration</h3>
+                    <p>Responsive sign-up interface with form validation and cohesive maroon brand identity.</p>
+                </div>
+            </div>
+
+            <!-- البطاقة 8 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/sign_up_purple_ink.png" alt="Purple Ink Sign Up" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Onboarding</span>
+                    </div>
+                    <h3>Purple-Ink Sign Up</h3>
+                    <p>Minimalist account creation flow crafted to match the soothing purple aesthetic of the reading platform.</p>
+                </div>
+            </div>
+
+            
+            <!-- البطاقة 9 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/message_cinemaroon.png" alt="Purple Ink Sign Up" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Onboarding</span>
+                    </div>
+                    <h3>CineMaroon Sign-Up Alert</h3>
+                    <p>Custom dark-mode confirmation dialog providing instant user feedback upon successful account registration.</p>
+                </div>
+            </div>
+
+            
+            <!-- البطاقة 10 -->
+            <div class="project-card" data-category="flutter">
+                <div class="mockup-stage">
+                    <div class="phone-frame">
+                        <img src="assets/images/log_in_purple_ink.png" alt="Purple Ink Sign Up" class="project-img">
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="tag">Flutter • Onboarding</span>
+                    </div>
+                    <h3>Purple-Ink Log In</h3>
+                    <p>Clean login interface featuring email validation, password visibility toggle, and Google sign-in integration.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <strong>CodeShowcase</strong> • Crafted with precision & creativity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
